@@ -38,35 +38,68 @@
         number: '01',
         id: 'childhood-cancer',
         name: 'Childhood Cancer',
-        description: 'We support the needs of children and families affected by childhood cancer.',
-        image: null,
+        description: 'Standing beside children and families facing pediatric cancer through community solidarity, emotional support, and early-awareness advocacy in Makassar.',
+        bullets: [
+          'Raises youth and community awareness around pediatric health warning signs and early care.',
+          'Organizes patient encouragement drives and emotional solidarity initiatives with local partners.',
+          'Supports affected families so no child endures treatment in isolation.',
+        ],
+        image: 'https://images.unsplash.com/photo-1578496781379-7dcfb995293d?w=700&q=80',
+        alt: 'Healthcare professional supporting a child in a pediatric care setting',
+        imagePosition: 'center center',
       },
       {
         number: '02',
         id: 'diabetes',
         name: 'Diabetes',
-        description: 'We work to reduce the prevalence of diabetes and improve quality of life for people living with diabetes.',
-        image: null,
+        description: 'Empowering young people and families in Makassar to prevent and manage diabetes through accessible health education and everyday lifestyle awareness.',
+        bullets: [
+          'Runs digital and community campaigns on balanced nutrition and routine physical activity.',
+          'Highlights early indicators of diabetes and how prevention protects long-term vision and vitality.',
+          'Coordinates community wellness discussions alongside local health outreach events.',
+        ],
+        image: 'https://images.unsplash.com/photo-1683727186226-910f31a9da45?w=700&q=80',
+        alt: 'Blood glucose monitoring for diabetes awareness and care',
+        imagePosition: 'center center',
       },
       {
         number: '03',
         id: 'disaster-relief',
         name: 'Disaster Relief',
-        description: 'We help meet immediate needs and provide long-term support for communities affected by natural disasters.',
-        image: null,
+        description: 'Mobilizing rapid youth volunteer readiness and coordinated relief drives across South Sulawesi when floods, severe weather, or natural disasters strike.',
+        bullets: [
+          'Collects, sorts, and packs non-perishable food, hygiene kits, and blankets for displaced families.',
+          'Coordinates relief logistics with Lions District 307 B2 Indonesia and local response partners.',
+          'Supports both immediate emergency aid and longer-term community recovery.',
+        ],
+        image: 'https://images.unsplash.com/photo-1780768160920-fcca9193b7bc?w=700&q=80',
+        alt: 'Emergency rescue responder assisting during a disaster relief operation',
+        imagePosition: 'center center',
       },
       {
         number: '04',
         id: 'environment',
         name: 'Environment',
-        description: 'We find ways to protect the environment, creating healthier communities and a more sustainable world.',
-        image: null,
+        description: 'Driving hands-on environmental stewardship in Makassar to protect local waterways, reduce plastic waste, and build cleaner, healthier neighborhoods.',
+        bullets: [
+          'Leads youth-powered neighborhood cleanups and coastal waste-reduction efforts.',
+          'Promotes waste sorting and reducing single-use plastics in schools and communities.',
+          'Integrates sustainability education into student workshops and outreach sessions.',
+        ],
+        image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=700&q=80',
+        alt: 'Hands holding a young green plant seedling representing environmental stewardship',
+        imagePosition: 'center center',
       },
       {
         number: '05',
         id: 'humanitarian',
         name: 'Humanitarian',
-        description: 'We identify crucial needs and provide humanitarian aid where it is needed most.',
+        description: 'Delivering compassionate, presence-first community support to local orphanages, shelters, and underserved families across Makassar.',
+        bullets: [
+          'Visits local orphanages regularly to share meals, mentor children, and lead activities.',
+          'Runs seasonal giveback drives for clothing, hygiene essentials, and school supplies.',
+          'Builds lasting relationships rooted in human connection rather than one-off donations.',
+        ],
         image: 'assets/images/IMG_4507.jpg',
         alt: 'Volunteers assisting community members during an outreach activity',
         imagePosition: 'center 42%',
@@ -75,14 +108,26 @@
         number: '06',
         id: 'hunger',
         name: 'Hunger',
-        description: 'We work to improve food security and access to nutritious food to help alleviate hunger.',
-        image: null,
+        description: 'Addressing food insecurity across Makassar by organizing staple food drives and sharing nutritious meals with children and low-income households.',
+        bullets: [
+          'Collects rice, cooking oil, and pantry staples to restock local orphanage and shelter kitchens.',
+          'Prepares and serves freshly cooked meals during weekend community outreach visits.',
+          'Supports childhood nutrition to help students focus, grow, and thrive in school.',
+        ],
+        image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=700&q=80',
+        alt: 'Volunteers distributing food and supplies during a community hunger relief drive',
+        imagePosition: 'center center',
       },
       {
         number: '07',
         id: 'vision',
         name: 'Vision',
-        description: 'We help prevent avoidable blindness and improve quality of life for people who are blind or visually impaired.',
+        description: 'Preventing avoidable blindness in Makassar through free eye screenings and custom prescription glasses for students, adults, and seniors.',
+        bullets: [
+          'Delivers acuity screenings, near-vision tests, and refraction checks in community eye camps.',
+          'Distributes custom prescription eyeglasses free of charge to underserved residents.',
+          'Reached 877 participants through the Clearer Vision, Brighter Futures initiative.',
+        ],
         image: 'assets/images/IMG_4521.jpg',
         alt: 'Eyeglasses handover during a Gift of Sight community service activity',
         imagePosition: 'center 38%',
@@ -91,8 +136,15 @@
         number: '08',
         id: 'youth',
         name: 'Youth',
-        description: 'We support young people so they can make positive choices, lead healthy and productive lives, and become the next generation of service leaders.',
-        image: null,
+        description: 'Putting young volunteers in charge of designing and leading community programs—from English literacy classes to civic action across Makassar.',
+        bullets: [
+          'Teaches weekly English literacy sessions at underserved schools and local orphanages.',
+          'Trains youth volunteers across Executive, Social Media, and Human Resources teams.',
+          'Turns student compassion into organized, youth-led community impact.',
+        ],
+        image: 'https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?w=700&q=80',
+        alt: 'Young community volunteers smiling together during a youth initiative',
+        imagePosition: 'center 30%',
       },
     ],
     teamDepartments: [
@@ -426,7 +478,6 @@
         </div>
         <div class="wwd-card-content">
           <h3 class="wwd-card-title">${pillar.name}</h3>
-          <p>${pillar.description}</p>
           <span class="wwd-arrow" aria-hidden="true">→</span>
         </div>
       </article>
@@ -476,6 +527,12 @@
             </div>
           </div>`;
 
+      const bulletsHtml = Array.isArray(pillar.bullets) && pillar.bullets.length
+        ? `<ul class="cause-modal-bullets">
+            ${pillar.bullets.map(item => `<li>${item}</li>`).join('')}
+          </ul>`
+        : '';
+
       modalBody.innerHTML = `
         ${mediaHtml}
         <div class="cause-modal-body-container">
@@ -485,6 +542,7 @@
           </div>
           <h3 class="cause-modal-title" id="cause-modal-title">${pillar.name}</h3>
           <p class="cause-modal-desc">${pillar.description}</p>
+          ${bulletsHtml}
           <div class="cause-modal-actions">
             <a href="${causeUrl}" class="btn-primary cause-modal-explore-btn" id="cause-modal-explore-btn">EXPLORE THIS CAUSE →</a>
             <button type="button" class="cause-modal-dismiss-btn" id="cause-modal-dismiss-btn" aria-label="Close cause summary">CLOSE</button>
