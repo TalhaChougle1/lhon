@@ -38,113 +38,121 @@
         number: '01',
         id: 'childhood-cancer',
         name: 'Childhood Cancer',
-        description: 'Standing beside children and families facing pediatric cancer through community solidarity, emotional support, and early-awareness advocacy in Makassar.',
-        bullets: [
-          'Raises youth and community awareness around pediatric health warning signs and early care.',
-          'Organizes patient encouragement drives and emotional solidarity initiatives with local partners.',
-          'Supports affected families so no child endures treatment in isolation.',
+        description: 'We support the needs of children and families affected by childhood cancer.',
+        summary: 'No child or family should navigate a pediatric cancer diagnosis in isolation. Through Lions and Leo service, youth volunteers help build community awareness and emotional solidarity for young patients and caregivers.',
+        highlights: [
+          'Raises awareness of pediatric health warning signs and early care.',
+          'Builds community empathy and encouragement for affected families.',
+          'Mobilizes youth volunteers to support pediatric wellness initiatives.'
         ],
-        image: 'https://images.unsplash.com/photo-1578496781379-7dcfb995293d?w=700&q=80',
-        alt: 'Healthcare professional supporting a child in a pediatric care setting',
-        imagePosition: 'center center',
+        image: 'assets/images/web/IMG_4486.jpg',
+        alt: 'Community participants gathered for the LHON service activity in Makassar',
+        imagePosition: 'center 30%',
       },
       {
         number: '02',
         id: 'diabetes',
         name: 'Diabetes',
-        description: 'Empowering young people and families in Makassar to prevent and manage diabetes through accessible health education and everyday lifestyle awareness.',
-        bullets: [
-          'Runs digital and community campaigns on balanced nutrition and routine physical activity.',
-          'Highlights early indicators of diabetes and how prevention protects long-term vision and vitality.',
-          'Coordinates community wellness discussions alongside local health outreach events.',
+        description: 'We work to reduce the prevalence of diabetes and improve quality of life for people living with diabetes.',
+        summary: 'Early education and healthy habits help prevent long-term complications such as vision loss and cardiovascular disease. Youth-led awareness encourages families to adopt proactive wellness routines.',
+        highlights: [
+          'Promotes balanced nutrition, active living, and preventive health.',
+          'Highlights the link between diabetes prevention and long-term eye health.',
+          'Equips young people to share practical wellness knowledge at home.'
         ],
-        image: 'https://images.unsplash.com/photo-1683727186226-910f31a9da45?w=700&q=80',
-        alt: 'Blood glucose monitoring for diabetes awareness and care',
-        imagePosition: 'center center',
+        image: 'assets/images/web/IMG_4495.jpg',
+        alt: 'Community member completing a health check during the LHON service activity in Makassar',
+        imagePosition: 'center 30%',
       },
       {
         number: '03',
         id: 'disaster-relief',
         name: 'Disaster Relief',
-        description: 'Mobilizing rapid youth volunteer readiness and coordinated relief drives across South Sulawesi when floods, severe weather, or natural disasters strike.',
-        bullets: [
-          'Collects, sorts, and packs non-perishable food, hygiene kits, and blankets for displaced families.',
-          'Coordinates relief logistics with Lions District 307 B2 Indonesia and local response partners.',
-          'Supports both immediate emergency aid and longer-term community recovery.',
+        description: 'We help meet immediate needs and provide long-term support for communities affected by natural disasters.',
+        summary: 'When floods, storms, or emergencies disrupt local communities, coordinated volunteer networks help bridge critical gaps in essentials and recovery support.',
+        highlights: [
+          'Supports emergency supply collection and organized packing drives.',
+          'Coordinates readiness alongside Lions District 307 B2 Indonesia.',
+          'Assists communities in rebuilding daily stability after emergencies.'
         ],
-        image: 'https://images.unsplash.com/photo-1780768160920-fcca9193b7bc?w=700&q=80',
-        alt: 'Emergency rescue responder assisting during a disaster relief operation',
-        imagePosition: 'center center',
+        image: 'assets/images/web/IMG_4504.jpg',
+        alt: 'Community hall organised for the LHON social service and outreach event in Makassar',
+        imagePosition: 'center 45%',
       },
       {
         number: '04',
         id: 'environment',
         name: 'Environment',
-        description: 'Driving hands-on environmental stewardship in Makassar to protect local waterways, reduce plastic waste, and build cleaner, healthier neighborhoods.',
-        bullets: [
-          'Leads youth-powered neighborhood cleanups and coastal waste-reduction efforts.',
-          'Promotes waste sorting and reducing single-use plastics in schools and communities.',
-          'Integrates sustainability education into student workshops and outreach sessions.',
+        description: 'We find ways to protect the environment, creating healthier communities and a more sustainable world.',
+        summary: 'A clean, healthy environment protects public health, reduces urban flooding, and creates safer neighborhoods for future generations.',
+        highlights: [
+          'Encourages neighborhood cleanups and responsible waste sorting.',
+          'Promotes reducing single-use plastics in daily community life.',
+          'Inspires youth environmental stewardship across Makassar.'
         ],
-        image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=700&q=80',
-        alt: 'Hands holding a young green plant seedling representing environmental stewardship',
-        imagePosition: 'center center',
+        image: 'assets/images/web/IMG_4530.jpg',
+        alt: 'Youth volunteers from Leo Hands of Nurture during the community service day in Makassar',
+        imagePosition: 'center 25%',
       },
       {
         number: '05',
         id: 'humanitarian',
         name: 'Humanitarian',
-        description: 'Delivering compassionate, presence-first community support to local orphanages, shelters, and underserved families across Makassar.',
-        bullets: [
-          'Visits local orphanages regularly to share meals, mentor children, and lead activities.',
-          'Runs seasonal giveback drives for clothing, hygiene essentials, and school supplies.',
-          'Builds lasting relationships rooted in human connection rather than one-off donations.',
+        description: 'We identify crucial needs and provide humanitarian aid where it is needed most.',
+        summary: 'Humanitarian service centers on showing up with dignity and direct care—meeting urgent community needs and strengthening support for vulnerable residents.',
+        highlights: [
+          'Identifies urgent local needs through direct community engagement.',
+          'Provides practical assistance, essential supplies, and on-site care.',
+          'Fosters lasting human connection beyond one-time donations.'
         ],
-        image: 'assets/images/IMG_4507.jpg',
-        alt: 'Volunteers assisting community members during an outreach activity',
-        imagePosition: 'center 42%',
+        image: 'assets/images/web/IMG_4507.jpg',
+        alt: 'Leo volunteers assisting community members at the registration and support table in Makassar',
+        imagePosition: 'center 25%',
       },
       {
         number: '06',
         id: 'hunger',
         name: 'Hunger',
-        description: 'Addressing food insecurity across Makassar by organizing staple food drives and sharing nutritious meals with children and low-income households.',
-        bullets: [
-          'Collects rice, cooking oil, and pantry staples to restock local orphanage and shelter kitchens.',
-          'Prepares and serves freshly cooked meals during weekend community outreach visits.',
-          'Supports childhood nutrition to help students focus, grow, and thrive in school.',
+        description: 'We work to improve food security and access to nutritious food to help alleviate hunger.',
+        summary: 'Consistent access to nutritious food supports children’s growth, concentration in school, and household stability during times of hardship.',
+        highlights: [
+          'Supports staple food collection for vulnerable households and shelters.',
+          'Helps strengthen nutrition security for children and families.',
+          'Encourages community solidarity through shared food assistance.'
         ],
-        image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=700&q=80',
-        alt: 'Volunteers distributing food and supplies during a community hunger relief drive',
-        imagePosition: 'center center',
+        image: 'assets/images/web/IMG_4505.jpg',
+        alt: 'Community members gathered at the LHON service activity in Makassar',
+        imagePosition: 'center 45%',
       },
       {
         number: '07',
         id: 'vision',
         name: 'Vision',
-        description: 'Preventing avoidable blindness in Makassar through free eye screenings and custom prescription glasses for students, adults, and seniors.',
-        bullets: [
-          'Delivers acuity screenings, near-vision tests, and refraction checks in community eye camps.',
-          'Distributes custom prescription eyeglasses free of charge to underserved residents.',
-          'Reached 877 participants through the Clearer Vision, Brighter Futures initiative.',
+        description: 'We help prevent avoidable blindness and improve quality of life for people who are blind or visually impaired.',
+        summary: 'Uncorrected vision problems hold students back in class and limit independence for adults and seniors. Accessible eye screenings and glasses restore clarity and opportunity.',
+        highlights: [
+          'Delivers free community eye screenings and near-vision checks.',
+          'Distributes prescription eyeglasses to residents in need.',
+          'Continues Lions Clubs International’s century-long SightFirst mission.'
         ],
-        image: 'assets/images/IMG_4521.jpg',
-        alt: 'Eyeglasses handover during a Gift of Sight community service activity',
-        imagePosition: 'center 38%',
+        image: 'assets/images/web/IMG_4521.jpg',
+        alt: 'Eyeglasses handover during the Gift of Sight community service activity in Makassar',
+        imagePosition: 'center 22%',
       },
       {
         number: '08',
         id: 'youth',
         name: 'Youth',
-        description: 'Putting young volunteers in charge of designing and leading community programs—from English literacy classes to civic action across Makassar.',
-        bullets: [
-          'Teaches weekly English literacy sessions at underserved schools and local orphanages.',
-          'Trains youth volunteers across Executive, Social Media, and Human Resources teams.',
-          'Turns student compassion into organized, youth-led community impact.',
+        description: 'We support young people so they can make positive choices, lead healthy and productive lives, and become the next generation of service leaders.',
+        summary: 'Under the Leo Club movement, young people take real leadership responsibility—designing, organizing, and delivering service projects that uplift their own communities.',
+        highlights: [
+          'Empowers high school and young volunteers to lead community service.',
+          'Builds teamwork, empathy, and practical organizational leadership.',
+          'Creates positive peer role models across Makassar.'
         ],
-        image: 'https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?w=700&q=80',
-        alt: 'Young community volunteers smiling together during a youth initiative',
-        imagePosition: 'center 30%',
+        image: 'assets/images/web/IMG_4531.jpg',
+        alt: 'Youth Leo Club volunteers supporting community members on site in Makassar',
+        imagePosition: 'center 22%',
       },
     ],
     teamDepartments: [
@@ -340,64 +348,120 @@
     ],
     teamCategories: ['EXECUTIVE TEAM', 'SOCIAL MEDIA TEAM', 'HUMAN RESOURCE TEAM'],
     teamMembers: [],
+    /* Completed events strictly in chronological order from verified client records */
     events: [
       {
         id: 'clearer-vision-brighter-futures',
         title: 'Clearer Vision, Brighter Futures',
         date: '28 June 2026',
-        category: 'HEALTH',
-        description: 'Free comprehensive eye examination and prescription glasses distribution for community members and youth across Makassar.',
-        image: 'assets/images/IMG_4504.jpg',
-        location: 'Makassar, South Sulawesi, Indonesia',
+        category: 'VISION & SOCIAL SERVICE',
+        description: 'Free comprehensive eye examination and prescription glasses distribution for community members and youth at Gereja GPIB Bahtera Kasih Makassar.',
+        image: 'assets/images/web/IMG_4504.jpg',
+        alt: 'Community outreach hall during Clearer Vision, Brighter Futures on 28 June 2026 in Makassar',
+        imagePosition: 'center 45%',
+        location: 'Gereja GPIB Bahtera Kasih Makassar, South Sulawesi, Indonesia',
+        outcomes: [
+          '877 participants reached',
+          'Free eye examinations & prescription glasses distribution',
+        ],
         statistics: {
           'Participants Reached': '877',
           'Prescription Glasses Distributed': 'Verified',
           'Community Volunteers': 'Active',
         },
+        detailPage: 'events/clearer-vision-brighter-futures.html',
         gallery: [
-          { src: 'assets/images/IMG_4477.jpg', caption: 'Briefing & Community Engagement' },
-          { src: 'assets/images/IMG_4486.jpg', caption: 'Participant Intake & Registration' },
-          { src: 'assets/images/IMG_4492.jpg', caption: 'Eye Screening & Refraction Testing' },
-          { src: 'assets/images/IMG_4495.jpg', caption: 'Near-Vision Reading Assessment' },
-          { src: 'assets/images/IMG_4521.jpg', caption: 'Gift of Sight Eyeglasses Handover' },
+          { src: 'assets/images/web/IMG_4478.jpg', caption: 'Briefing & Community Engagement' },
+          { src: 'assets/images/web/IMG_4492.jpg', caption: 'Eye Screening & Refraction Testing' },
         ],
       },
+    ],
+
+    /* ── Homepage gallery ──────────────────────────────────────────
+       Single source of truth for OUR GALLERY on index.html.
+       Duplicates removed (visual + hash). Portrait images removed.
+       Removed:
+         IMG_4505 — near-identical wide hall shot as IMG_4504
+         IMG_4478 — same speaker subject/moment as IMG_4479 (lower res crop)
+         IMG_4481 — same speaker subject/moment as IMG_4479 (tightest crop)
+         IMG_4522 — same Gift of Sight handover pose as IMG_4521
+         IMG_4529 — same Gift of Sight handover pose as IMG_4521
+         IMG_4524 — same eye-exam desk scene as IMG_4493, less sharp
+         IMG_4530 — portrait orientation (788×1400), removed per spec
+         IMG_4531 — portrait orientation (788×1400), removed per spec
+    ────────────────────────────────────────────────────────────── */
+    galleryImages: [
       {
-        id: 'event-details-to-be-provided',
-        title: 'English Literacy Sessions',
-        date: 'Ongoing Program',
-        category: 'EDUCATION',
-        description: 'Regular English learning and literacy sessions for children in underserved schools and orphanages in Makassar.',
-        image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=85',
-        location: 'Makassar, South Sulawesi, Indonesia',
-        statistics: {},
-        gallery: [
-          { src: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&q=80', caption: 'Children learning English with volunteers' },
-        ],
+        src: 'assets/images/web/IMG_4504.jpg',
+        ratio: 1.7766,
+        caption: 'Community Outreach Hall',
+        dataCap: 'Community outreach hall during the eye care and social service event',
+        cat: 'Health · GPIB Bahtera Kasih',
+        date: '28 June 2026',
+        alt: 'Community outreach hall during the 28 June 2026 eye care event at GPIB Bahtera Kasih Makassar',
       },
       {
-        id: 'event-details-to-be-provided',
-        title: 'Orphanage Support & Community Visits',
-        date: 'Ongoing Program',
-        category: 'COMMUNITY',
-        description: 'Regular visits, donations, and hands-on activities bringing joy, mentorship, and essentials to local orphanages.',
-        image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=85',
-        location: 'Makassar, South Sulawesi, Indonesia',
-        statistics: {},
-        gallery: [
-          { src: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=700&q=80', caption: 'Volunteers spending time with children' },
-        ],
+        src: 'assets/images/web/IMG_4479.jpg',
+        ratio: 0.5629,
+        caption: 'Opening Briefing',
+        dataCap: 'Briefing and guidance for community attendees',
+        cat: 'Community · GPIB Bahtera Kasih',
+        date: '28 June 2026',
+        alt: 'Lions Club representative addressing community attendees during the opening briefing',
       },
       {
-        id: 'event-details-to-be-provided',
-        title: '[EVENT TITLE TO BE PROVIDED]',
-        date: '[EVENT DATE TO BE PROVIDED]',
-        category: 'EVENT',
-        description: '[Event description, location, and verified results will be added when official information is provided.]',
-        image: null,
-        location: null,
-        statistics: {},
-        gallery: [],
+        src: 'assets/images/web/IMG_4492.jpg',
+        ratio: 0.5629,
+        caption: 'Eye Screening & Refraction',
+        dataCap: 'Eye screening and trial lens fitting',
+        cat: 'Health · Gift of Sight',
+        date: '28 June 2026',
+        alt: 'Optometrist fitting trial lenses for a participant beside a vision chart',
+      },
+      {
+        src: 'assets/images/web/IMG_4486.jpg',
+        ratio: 0.5629,
+        caption: 'Intake & Registration',
+        dataCap: 'Participant intake and registration',
+        cat: 'Community · Registration',
+        date: '28 June 2026',
+        alt: 'Community participants and volunteers at the event registration desk',
+      },
+      {
+        src: 'assets/images/web/IMG_4495.jpg',
+        ratio: 0.5629,
+        caption: 'Near-Vision Reading Test',
+        dataCap: 'Near-vision reading assessment',
+        cat: 'Health · Gift of Sight',
+        date: '28 June 2026',
+        alt: 'A participant completing a near-vision reading test',
+      },
+      {
+        src: 'assets/images/web/IMG_4507.jpg',
+        ratio: 0.5629,
+        caption: 'Volunteer Coordination',
+        dataCap: 'Volunteers coordinating at the service table',
+        cat: 'Volunteering · Makassar',
+        date: '28 June 2026',
+        alt: 'Volunteers assisting community members at the service table',
+      },
+      {
+        src: 'assets/images/web/IMG_4521.jpg',
+        ratio: 0.5629,
+        caption: 'Eyeglasses Handover',
+        dataCap: 'Gift of Sight eyeglasses handover',
+        cat: 'Health · Gift of Sight',
+        date: '28 June 2026',
+        alt: 'Community member receiving free prescription eyeglasses during Gift of Sight',
+      },
+      {
+        src: 'assets/images/web/IMG_4493.jpg',
+        ratio: 0.5629,
+        caption: 'Vision Assessment',
+        dataCap: 'Vision assessment session',
+        cat: 'Health · Gift of Sight',
+        date: '28 June 2026',
+        alt: 'Vision assessment session during the Clearer Vision, Brighter Futures event',
       },
     ],
   };
@@ -408,80 +472,116 @@
     return (isSubdir && p.startsWith('assets/')) ? '../' + p : p;
   }
 
-  function getCauseIconSvg(id) {
-    switch (id) {
-      case 'childhood-cancer':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M24 6 C20 16 14 26 12 36 C10 42 16 44 20 40 L24 35 L28 40 C32 44 38 42 36 36 C34 26 28 16 24 6 Z" stroke-linejoin="round"/>
-          <circle cx="24" cy="20" r="3.5" fill="currentColor" stroke="none" opacity="0.35"/>
-        </svg>`;
-      case 'diabetes':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <circle cx="24" cy="24" r="16" stroke-width="3.5"/>
-          <path d="M24 15 C24 15 18 23 18 27 C18 30.3 20.7 33 24 33 C27.3 33 30 30.3 30 27 C30 23 24 15 24 15 Z" fill="currentColor" stroke="none" opacity="0.35"/>
-        </svg>`;
-      case 'disaster-relief':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M24 6 L38 12 V24 C38 33 24 42 24 42 C24 42 10 33 10 24 V12 L24 6 Z" stroke-linejoin="round"/>
-          <path d="M24 17 V31 M17 24 H31" stroke-linecap="round"/>
-        </svg>`;
-      case 'environment':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M14 36 C14 36 12 22 26 10 C26 10 38 10 38 22 C38 36 24 38 14 36 Z" stroke-linejoin="round"/>
-          <path d="M14 36 C22 30 26 22 30 16" stroke-linecap="round"/>
-          <path d="M23 25 C28 26 31 28 34 32" stroke-linecap="round"/>
-        </svg>`;
-      case 'hunger':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M10 24 C10 32 16 38 24 38 C32 38 38 32 38 24 H10 Z" stroke-linejoin="round"/>
-          <path d="M24 38 V42 M16 42 H32" stroke-linecap="round"/>
-          <path d="M17 16 C17 16 20 18 20 21 M24 11 C24 11 27 14 27 21 M31 16 C31 16 34 18 34 21" stroke-linecap="round"/>
-        </svg>`;
-      case 'humanitarian':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M24 14 C21 9 14 9 11 13 C7 18 10 24 16 30 L24 38 L32 30 C38 24 41 18 37 13 C34 9 27 9 24 14 Z" stroke-linejoin="round"/>
-          <path d="M18 20 C18 20 20 23 24 23 C28 23 30 20 30 20" stroke-linecap="round"/>
-        </svg>`;
-      case 'vision':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <path d="M6 24 C11 14 20 9 24 9 C28 9 37 14 42 24 C37 34 28 39 24 39 C20 39 11 34 6 24 Z" stroke-linejoin="round"/>
-          <circle cx="24" cy="24" r="6" stroke-width="3"/>
-          <circle cx="24" cy="24" r="2.5" fill="currentColor"/>
-        </svg>`;
-      case 'youth':
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <polygon points="24,7 28.8,17 39.8,18.6 31.9,26.3 33.8,37.2 24,32 14.2,37.2 16.1,26.3 8.2,18.6 19.2,17" stroke-linejoin="round"/>
-          <circle cx="24" cy="22" r="3" fill="currentColor" stroke="none" opacity="0.35"/>
-        </svg>`;
-      default:
-        return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" class="cause-svg" aria-hidden="true">
-          <circle cx="24" cy="24" r="16"/>
-        </svg>`;
-    }
+  function renderHomepageGallery() {
+    const collage = $('#gallery-collage');
+    if (!collage) return;
+    const imgs = siteData.galleryImages;
+    if (!imgs || !imgs.length) return;
+
+    /* Row groupings — sum of ratios kept ≈ 4.0 desktop, works naturally at all widths.
+       Row 1: landscape + 4 portraits  (sum 4.025)
+       Row 2: 3 portraits              (sum 1.689 — tall, fills width) */
+    const rows = [
+      [0, 1, 2, 3, 4],  /* IMG_4504, IMG_4479, IMG_4492, IMG_4486, IMG_4495 */
+      [5, 6, 7],        /* IMG_4507, IMG_4521, IMG_4493 */
+    ];
+
+    const tilts = [-1.5, 1.8, -1.2, 2, -1, 1.5, -2, 1.2];
+
+    collage.innerHTML = rows.map((indices, rowIdx) => `
+      <div class="gallery-row">
+        ${indices.map(i => {
+          const img = imgs[i];
+          return `
+            <div class="gallery-item gi-${i + 1}" style="flex: ${img.ratio} 1 0;" data-caption="${img.dataCap}" data-cat="${img.cat}" data-date="${img.date}" tabindex="0" role="button" aria-label="View photo: ${img.caption}">
+              <div class="gallery-photo-frame" style="transform: rotate(${tilts[i]}deg);">
+                <img src="${img.src}" alt="${img.alt}" loading="lazy" />
+                <span class="gallery-caption ${rowIdx === 1 ? 'caption-top' : ''}">${img.caption}</span>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `).join('') + `
+      <div class="gallery-sparkles" aria-hidden="true">
+        <span class="g-spark gs1">✦</span>
+        <span class="g-spark gs2">✧</span>
+        <span class="g-spark gs3">✦</span>
+      </div>
+    `;
+  }
+
+  function renderPendingPhotoSlot(pillar, compact = false) {
+    return `
+      <div class="wwd-photo-pending ${compact ? 'is-modal-pending' : ''}" data-pending-photo="${pillar.id}">
+        <div class="wwd-pending-frame">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="wwd-pending-icon" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <circle cx="12" cy="12" r="3.2"/>
+            <path d="M8 5l1.2-2h5.6L16 5"/>
+          </svg>
+          <span class="wwd-pending-title">${pillar.name}</span>
+          <span class="wwd-pending-label">Client Photograph Pending</span>
+        </div>
+      </div>
+    `;
   }
 
   function renderPillars() {
     const grid = $('#pillar-grid');
     if (!grid) return;
     grid.innerHTML = siteData.pillars.map(pillar => `
-      <article class="wwd-card" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-label="View details for cause ${pillar.number}: ${pillar.name}" data-pillar-id="${pillar.id}">
+      <article class="wwd-card" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-label="View summary for cause ${pillar.number}: ${pillar.name}" data-pillar-id="${pillar.id}">
         <div class="wwd-card-number" aria-hidden="true">${pillar.number}</div>
-        <div class="wwd-card-image ${pillar.image ? '' : 'wwd-card-graphic-wrap'}" aria-hidden="true">
+        <div class="wwd-card-image ${pillar.image ? '' : 'wwd-card-image-pending'}" aria-hidden="true">
           ${pillar.image ? `
-            <img src="${resolveAssetPath(pillar.image)}" alt="${pillar.alt || pillar.name}" loading="eager" style="${pillar.imagePosition ? `object-position: ${pillar.imagePosition};` : ''}" />
-          ` : `
-            <div class="wwd-cause-graphic cause-${pillar.id}">
-              ${getCauseIconSvg(pillar.id)}
-              <span class="wwd-cause-badge">${pillar.name}</span>
-            </div>
-          `}
+            <img src="${resolveAssetPath(pillar.image)}" alt="${pillar.alt || pillar.name}" loading="lazy" decoding="async" style="${pillar.imagePosition ? `object-position: ${pillar.imagePosition};` : ''}" />
+          ` : renderPendingPhotoSlot(pillar)}
         </div>
         <div class="wwd-card-content">
           <h3 class="wwd-card-title">${pillar.name}</h3>
-          <span class="wwd-arrow" aria-hidden="true">→</span>
+          <span class="wwd-card-cta-row">
+            <span class="wwd-arrow" aria-hidden="true">→</span>
+          </span>
         </div>
       </article>
     `).join('');
+  }
+
+  let activeScrollLockCount = 0;
+  let lockedScrollY = 0;
+
+  function lockBodyScroll() {
+    if (activeScrollLockCount === 0) {
+      lockedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+      document.documentElement.classList.add('scroll-locked');
+      document.body.style.position = 'fixed';
+      document.body.style.top = `-${lockedScrollY}px`;
+      document.body.style.left = '0';
+      document.body.style.right = '0';
+      document.body.style.width = '100%';
+    }
+    activeScrollLockCount += 1;
+  }
+
+  function unlockBodyScroll() {
+    if (activeScrollLockCount <= 0) return;
+    activeScrollLockCount -= 1;
+    if (activeScrollLockCount === 0) {
+      const htmlEl = document.documentElement;
+      const prevBehavior = htmlEl.style.scrollBehavior;
+      htmlEl.classList.remove('scroll-locked');
+      htmlEl.style.scrollBehavior = 'auto';
+      document.body.style.position = '';
+      document.body.style.top = '';
+      document.body.style.left = '';
+      document.body.style.right = '';
+      document.body.style.width = '';
+      window.scrollTo(0, lockedScrollY);
+      requestAnimationFrame(() => {
+        htmlEl.style.scrollBehavior = prevBehavior;
+      });
+    }
   }
 
   function initCauseModal() {
@@ -495,7 +595,6 @@
 
     let lastFocusedElement = null;
     let isOpen = false;
-    let savedScrollY = 0;
 
     function openCauseModal(pillarId) {
       if (isOpen) return;
@@ -507,29 +606,25 @@
         lastFocusedElement.setAttribute('aria-expanded', 'true');
       }
 
-      savedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
-
       const isSubdir = window.location.pathname.includes('/events/') || window.location.pathname.includes('/causes/');
       const causeUrl = (isSubdir ? '../causes/' : 'causes/') + pillar.id + '.html';
 
       const mediaHtml = pillar.image
         ? `<div class="cause-modal-media">
             <div class="cause-modal-image-wrap">
-              <img src="${resolveAssetPath(pillar.image)}" alt="${pillar.alt || pillar.name}" loading="eager" style="${pillar.imagePosition ? `object-position: ${pillar.imagePosition};` : ''}" />
+              <img src="${resolveAssetPath(pillar.image)}" alt="${pillar.alt || pillar.name}" loading="eager" decoding="async" style="${pillar.imagePosition ? `object-position: ${pillar.imagePosition};` : ''}" />
             </div>
           </div>`
         : `<div class="cause-modal-media">
-            <div class="cause-modal-graphic-wrap cause-${pillar.id}" aria-hidden="true">
-              <div class="cause-modal-graphic">
-                ${getCauseIconSvg(pillar.id)}
-                <span class="wwd-cause-badge">${pillar.name}</span>
-              </div>
+            <div class="cause-modal-pending-wrap">
+              ${renderPendingPhotoSlot(pillar, true)}
+              ${pillar.requiredPhoto ? `<p class="cause-modal-pending-note">${pillar.requiredPhoto}</p>` : ''}
             </div>
           </div>`;
 
-      const bulletsHtml = Array.isArray(pillar.bullets) && pillar.bullets.length
-        ? `<ul class="cause-modal-bullets">
-            ${pillar.bullets.map(item => `<li>${item}</li>`).join('')}
+      const bulletsHtml = Array.isArray(pillar.highlights) && pillar.highlights.length
+        ? `<ul class="cause-modal-bullets" aria-label="Why this cause matters">
+            ${pillar.highlights.map(item => `<li>${item}</li>`).join('')}
           </ul>`
         : '';
 
@@ -542,6 +637,7 @@
           </div>
           <h3 class="cause-modal-title" id="cause-modal-title">${pillar.name}</h3>
           <p class="cause-modal-desc">${pillar.description}</p>
+          ${pillar.summary ? `<p class="cause-modal-summary">${pillar.summary}</p>` : ''}
           ${bulletsHtml}
           <div class="cause-modal-actions">
             <a href="${causeUrl}" class="btn-primary cause-modal-explore-btn" id="cause-modal-explore-btn">EXPLORE THIS CAUSE →</a>
@@ -550,20 +646,18 @@
         </div>
       `;
 
-      // Prevent background scrolling while modal is open
-      document.body.style.overflow = 'hidden';
+      lockBodyScroll();
 
       overlay.removeAttribute('hidden');
-      void overlay.offsetWidth; // Force reflow
+      void overlay.offsetWidth;
       overlay.classList.add('open');
       isOpen = true;
 
-      // Focus management: focus Explore button for immediate keyboard accessibility
       const exploreBtn = $('#cause-modal-explore-btn', modalBody);
       if (exploreBtn) {
-        exploreBtn.focus();
+        exploreBtn.focus({ preventScroll: true });
       } else if (closeBtn) {
-        closeBtn.focus();
+        closeBtn.focus({ preventScroll: true });
       }
 
       const dismissBtn = $('#cause-modal-dismiss-btn', modalBody);
@@ -577,8 +671,7 @@
       isOpen = false;
 
       overlay.classList.remove('open');
-      document.body.style.overflow = '';
-      window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+      unlockBodyScroll();
 
       setTimeout(() => {
         if (!isOpen) {
@@ -592,12 +685,15 @@
           lastFocusedElement.setAttribute('aria-expanded', 'false');
         }
         if (typeof lastFocusedElement.focus === 'function') {
-          lastFocusedElement.focus();
+          try {
+            lastFocusedElement.focus({ preventScroll: true });
+          } catch (_) {
+            lastFocusedElement.focus();
+          }
         }
       }
     }
 
-    // Event delegation on pillar cards
     grid.addEventListener('click', e => {
       const card = e.target.closest('.wwd-card');
       if (!card) return;
@@ -624,7 +720,6 @@
       }
     });
 
-    // Focus trap inside dialog
     dialog.addEventListener('keydown', e => {
       if (e.key !== 'Tab') return;
       const focusable = dialog.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
@@ -644,19 +739,37 @@
 
   function renderEventTimeline() {
     const timeline = $('#event-timeline');
+    const noteEl = $('#timeline-record-note');
     if (!timeline) return;
     const isSubdir = window.location.pathname.includes('/events/');
     const basePath = isSubdir ? '' : 'events/';
 
+    if (!siteData.events.length) {
+      timeline.innerHTML = '';
+      if (noteEl) {
+        noteEl.innerHTML = `<p>Completed events will appear here in chronological order once the official client activity document is supplied.</p>`;
+      }
+      return;
+    }
+
     timeline.innerHTML = siteData.events.map((event, index) => {
       const isRight = index % 2 === 1;
       const sideClass = isRight ? 'timeline-side-right' : 'timeline-side-left';
+      const outcomesHtml = Array.isArray(event.outcomes) && event.outcomes.length
+        ? `<ul class="timeline-outcomes" aria-label="Verified event outcomes">
+            ${event.outcomes.map(item => `<li>${item}</li>`).join('')}
+          </ul>`
+        : '';
+      const locationInline = event.location
+        ? `<p class="timeline-location-inline">📍 ${event.location}</p>`
+        : '';
+      const detailHref = event.detailPage ? (isSubdir ? event.detailPage.replace(/^events\//, '') : event.detailPage) : `${basePath}${event.id}.html`;
 
       const cardHtml = `
         <div class="timeline-event-card">
           <div class="timeline-image-wrap ${event.image ? '' : 'timeline-image-placeholder'}" aria-hidden="true">
             ${event.image ? `
-              <img src="${resolveAssetPath(event.image)}" alt="${event.title}" loading="eager" />
+              <img src="${resolveAssetPath(event.image)}" alt="${event.alt || event.title}" loading="lazy" decoding="async" style="${event.imagePosition ? `object-position: ${event.imagePosition};` : ''}" />
             ` : `
               <div class="timeline-placeholder-content">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="timeline-placeholder-icon" aria-hidden="true">
@@ -674,9 +787,11 @@
               <span class="timeline-card-date-inline">${event.date}</span>
             </div>
             <h3 class="timeline-event-title">${event.title}</h3>
+            ${locationInline}
             <p class="timeline-event-desc">${event.description}</p>
+            ${outcomesHtml}
             <div class="timeline-card-bottom">
-              <a class="timeline-cta-btn" href="${basePath}${event.id}.html">VIEW EVENT <span class="cta-arrow" aria-hidden="true">→</span></a>
+              <a class="timeline-cta-btn" href="${detailHref}">VIEW EVENT DETAILS <span class="cta-arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -705,6 +820,10 @@
         </article>
       `;
     }).join('');
+
+    if (noteEl) {
+      noteEl.innerHTML = `<p>Additional completed events will be added chronologically once confirmed in the official LHON activity document.</p>`;
+    }
   }
 
   function renderMemberCard(member, isFeatured = false) {
@@ -992,7 +1111,15 @@
     const content = $('#event-detail-content');
     const eventId = document.body.dataset.eventId;
     if (!content || !eventId) return;
-    const event = siteData.events.find(item => item.id === eventId) || siteData.events[0];
+    const event = siteData.events.find(item => item.id === eventId);
+    if (!event) {
+      content.innerHTML = `
+        <div class="section-label">EVENT RECORD</div>
+        <h1 id="event-detail-title" class="display-headline">EVENT DETAILS PENDING</h1>
+        <p class="timeline-intro">Official event dates, location, description, photographs, and verified outcomes will be published here once confirmed in the client event record.</p>
+      `;
+      return;
+    }
     const stats = Object.entries(event.statistics || {}).filter(([, value]) => value !== null && value !== undefined && value !== '');
     
     let galleryHtml = '';
@@ -1062,6 +1189,7 @@
   }
 
   renderPillars();
+  renderHomepageGallery();
   renderEventTimeline();
   renderTeamDirectory();
   renderEventDetail();
@@ -1379,6 +1507,7 @@
     const lbCap     = $('#lightbox-caption');
     const lbCat     = $('#lightbox-cat');
     const lbDate    = $('#lightbox-date');
+    const lbCounter = $('#lightbox-counter');
     const lbClose   = $('#lightbox-close');
     const lbPrev    = $('#lightbox-prev');
     const lbNext    = $('#lightbox-next');
@@ -1387,6 +1516,7 @@
 
     let current = 0;
     let touchX  = 0;
+    let isLbOpen = false;
 
     lbImg.style.transition = 'opacity 0.18s ease';
 
@@ -1401,6 +1531,10 @@
       };
     }
 
+    function updateCounter() {
+      if (lbCounter) lbCounter.textContent = `${current + 1} / ${items.length}`;
+    }
+
     function openLightbox(idx) {
       current = idx;
       const d = getData(items[idx]);
@@ -1408,23 +1542,36 @@
       lbCap.textContent  = d.caption;
       lbCat.textContent  = d.cat;
       lbDate.textContent = d.date;
+      updateCounter();
       lightbox.removeAttribute('hidden');
       lbOverlay.removeAttribute('hidden');
-      document.body.style.overflow = 'hidden';
-      lbClose.focus();
+      if (!isLbOpen) {
+        lockBodyScroll();
+        isLbOpen = true;
+      }
+      if (lbClose) lbClose.focus({ preventScroll: true });
     }
 
     function closeLightbox() {
+      if (!isLbOpen) return;
+      isLbOpen = false;
       lightbox.setAttribute('hidden', '');
       lbOverlay.setAttribute('hidden', '');
-      document.body.style.overflow = '';
+      unlockBodyScroll();
       const item = items[current];
-      if (item) item.focus();
+      if (item) {
+        try {
+          item.focus({ preventScroll: true });
+        } catch (_) {
+          item.focus();
+        }
+      }
     }
 
     function navigate(dir) {
       current = (current + dir + items.length) % items.length;
       const d = getData(items[current]);
+      updateCounter();
       lbImg.style.opacity = '0';
       setTimeout(() => {
         lbImg.src = d.src; lbImg.alt = d.alt;
@@ -1448,7 +1595,7 @@
     lbNext    && lbNext.addEventListener('click', () => navigate(1));
 
     document.addEventListener('keydown', e => {
-      if (lightbox.hasAttribute('hidden')) return;
+      if (!isLbOpen || lightbox.hasAttribute('hidden')) return;
       if (e.key === 'Escape')     closeLightbox();
       if (e.key === 'ArrowLeft')  navigate(-1);
       if (e.key === 'ArrowRight') navigate(1);
