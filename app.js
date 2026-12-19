@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    LEO HANDS OF NURTURE — app.js v4
    ============================================================ */
 
@@ -348,14 +348,32 @@
     ],
     teamCategories: ['EXECUTIVE TEAM', 'SOCIAL MEDIA TEAM', 'HUMAN RESOURCE TEAM'],
     teamMembers: [],
-    /* Completed events strictly in chronological order from verified client records */
+    /* Completed events — newest first */
     events: [
+      {
+        id: 'english-bestie-learning',
+        title: 'English Learning Activities',
+        date: '17 October 2026',
+        category: 'EDUCATION',
+        description: 'Collaborated with English Bestie to teach English grammar to elementary and junior high school children in Pampang, distributing snacks and pencil cases.',
+        image: null,
+        location: 'Pampang, Panakkukang, Makassar',
+      },
+      {
+        id: 'world-food-day-2026',
+        title: 'World Food Day Celebration',
+        date: '16 October 2026',
+        category: 'HUNGER',
+        description: 'Joined Lions Club Makassar Grow and the District Hunger Committee to commemorate World Food Day with a community service activity in Tunjung Mae Village.',
+        image: null,
+        location: 'Tunjung Mae Village, Makassar',
+      },
       {
         id: 'clearer-vision-brighter-futures',
         title: 'Clearer Vision, Brighter Futures',
         date: '28 June 2026',
         category: 'VISION & SOCIAL SERVICE',
-        description: 'Free comprehensive eye examination and prescription glasses distribution for community members and youth at Gereja GPIB Bahtera Kasih Makassar.',
+        description: 'Free comprehensive eye examination and prescription glasses distribution for 877 community members and youth at Gereja GPIB Bahtera Kasih Makassar.',
         image: 'assets/images/web/IMG_4504.jpg',
         alt: 'Community outreach hall during Clearer Vision, Brighter Futures on 28 June 2026 in Makassar',
         imagePosition: 'center 45%',
@@ -375,93 +393,68 @@
           { src: 'assets/images/web/IMG_4492.jpg', caption: 'Eye Screening & Refraction Testing' },
         ],
       },
-    ],
-
-    /* ── Homepage gallery ──────────────────────────────────────────
-       Single source of truth for OUR GALLERY on index.html.
-       Duplicates removed (visual + hash). Portrait images removed.
-       Removed:
-         IMG_4505 — near-identical wide hall shot as IMG_4504
-         IMG_4478 — same speaker subject/moment as IMG_4479 (lower res crop)
-         IMG_4481 — same speaker subject/moment as IMG_4479 (tightest crop)
-         IMG_4522 — same Gift of Sight handover pose as IMG_4521
-         IMG_4529 — same Gift of Sight handover pose as IMG_4521
-         IMG_4524 — same eye-exam desk scene as IMG_4493, less sharp
-         IMG_4530 — portrait orientation (788×1400), removed per spec
-         IMG_4531 — portrait orientation (788×1400), removed per spec
-    ────────────────────────────────────────────────────────────── */
-    galleryImages: [
       {
-        src: 'assets/images/web/IMG_4504.jpg',
-        ratio: 1.7766,
-        caption: 'Community Outreach Hall',
-        dataCap: 'Community outreach hall during the eye care and social service event',
-        cat: 'Health · GPIB Bahtera Kasih',
-        date: '28 June 2026',
-        alt: 'Community outreach hall during the 28 June 2026 eye care event at GPIB Bahtera Kasih Makassar',
+        id: 'christmas-celebration-murni-orphanage',
+        title: 'Christmas Celebration \u2014 Murni Orphanage',
+        date: '22 December 2025',
+        category: 'COMMUNITY',
+        description: 'Organised a Christmas celebration for children of Murni Orphanage with 15 Leo members, distributing gifts of tumblers, pencils, notebooks and stationery.',
+        image: null,
+        location: 'Murni Orphanage, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4479.jpg',
-        ratio: 0.5629,
-        caption: 'Opening Briefing',
-        dataCap: 'Briefing and guidance for community attendees',
-        cat: 'Community · GPIB Bahtera Kasih',
-        date: '28 June 2026',
-        alt: 'Lions Club representative addressing community attendees during the opening briefing',
+        id: 'christmas-fundraising-cookies',
+        title: 'Christmas Fundraising \u2014 Cookies for a Cause',
+        date: '10 December 2025',
+        category: 'FUNDRAISING',
+        description: 'Sold cookies in various flavours to raise funds for a Christmas celebration with the children of Murni Orphanage.',
+        image: null,
+        location: 'Jalan Dr. Sutomo, PSTM, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4492.jpg',
-        ratio: 0.5629,
-        caption: 'Eye Screening & Refraction',
-        dataCap: 'Eye screening and trial lens fitting',
-        cat: 'Health · Gift of Sight',
-        date: '28 June 2026',
-        alt: 'Optometrist fitting trial lenses for a participant beside a vision chart',
+        id: 'gift-of-sight-phinisi-point',
+        title: 'Gift of Sight \u2014 Community Eye Screening',
+        date: '11 October 2025',
+        category: 'HEALTH',
+        description: 'Supported a large-scale vision service project at Mall Phinisi Point, assisting with participant registration and eyeglasses preparation for youth and adult beneficiaries.',
+        image: null,
+        location: 'Mall Phinisi Point, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4486.jpg',
-        ratio: 0.5629,
-        caption: 'Intake & Registration',
-        dataCap: 'Participant intake and registration',
-        cat: 'Community · Registration',
-        date: '28 June 2026',
-        alt: 'Community participants and volunteers at the event registration desk',
+        id: 'feeding-stray-cats',
+        title: 'Feeding Stray Cats',
+        date: '28 September 2025',
+        category: 'COMMUNITY',
+        description: 'Members fed stray cats along the streets surrounding Al-Markaz Mosque, reflecting the club\u0027s values of kindness, empathy and community care.',
+        image: null,
+        location: 'Al-Markaz Mosque area, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4495.jpg',
-        ratio: 0.5629,
-        caption: 'Near-Vision Reading Test',
-        dataCap: 'Near-vision reading assessment',
-        cat: 'Health · Gift of Sight',
-        date: '28 June 2026',
-        alt: 'A participant completing a near-vision reading test',
+        id: 'sehari-bersama-anak-kanker',
+        title: 'Sehari Bersama Anak Kanker',
+        date: '27 September 2025',
+        category: 'CHILDHOOD CANCER',
+        description: 'Visited Yayasan Kasih Anak Kanker Indonesia (YKAKI), donating supplies and spending time with children through flower arranging, pot painting and seed planting.',
+        image: null,
+        location: 'Rumah YKAKI, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4507.jpg',
-        ratio: 0.5629,
-        caption: 'Volunteer Coordination',
-        dataCap: 'Volunteers coordinating at the service table',
-        cat: 'Volunteering · Makassar',
-        date: '28 June 2026',
-        alt: 'Volunteers assisting community members at the service table',
+        id: 'baf-run-makassar',
+        title: 'BAF RUN Makassar',
+        date: '3 August 2025',
+        category: 'HEALTH & COMMUNITY',
+        description: 'Joined a 3 km virtual run and Zumba session, then conducted social services for orphanage children and an environmental cleanup at Pantai Losari Beach.',
+        image: null,
+        location: 'Customer Xperience Center, Tanjung Bunga, Makassar',
       },
       {
-        src: 'assets/images/web/IMG_4521.jpg',
-        ratio: 0.5629,
-        caption: 'Eyeglasses Handover',
-        dataCap: 'Gift of Sight eyeglasses handover',
-        cat: 'Health · Gift of Sight',
-        date: '28 June 2026',
-        alt: 'Community member receiving free prescription eyeglasses during Gift of Sight',
-      },
-      {
-        src: 'assets/images/web/IMG_4493.jpg',
-        ratio: 0.5629,
-        caption: 'Vision Assessment',
-        dataCap: 'Vision assessment session',
-        cat: 'Health · Gift of Sight',
-        date: '28 June 2026',
-        alt: 'Vision assessment session during the Clearer Vision, Brighter Futures event',
+        id: 'road-to-baf-run',
+        title: 'Road to BAF RUN',
+        date: '20 July 2025',
+        category: 'CHILDHOOD CANCER',
+        description: 'Paraded along car-free Jalan Sudirman carrying a banner and encouraging the public to donate towards building a children\u0027s cancer house in Makassar.',
+        image: null,
+        location: 'Jalan Sudirman, Makassar',
       },
     ],
   };
@@ -746,86 +739,41 @@
 
     if (!siteData.events.length) {
       timeline.innerHTML = '';
-      if (noteEl) {
-        noteEl.innerHTML = `<p>Completed events will appear here in chronological order once the official client activity document is supplied.</p>`;
-      }
       return;
     }
 
-    timeline.innerHTML = siteData.events.map((event, index) => {
-      const isRight = index % 2 === 1;
-      const sideClass = isRight ? 'timeline-side-right' : 'timeline-side-left';
-      const outcomesHtml = Array.isArray(event.outcomes) && event.outcomes.length
-        ? `<ul class="timeline-outcomes" aria-label="Verified event outcomes">
-            ${event.outcomes.map(item => `<li>${item}</li>`).join('')}
-          </ul>`
-        : '';
-      const locationInline = event.location
-        ? `<p class="timeline-location-inline">📍 ${event.location}</p>`
-        : '';
-      const detailHref = event.detailPage ? (isSubdir ? event.detailPage.replace(/^events\//, '') : event.detailPage) : `${basePath}${event.id}.html`;
-
-      const cardHtml = `
-        <div class="timeline-event-card">
-          <div class="timeline-image-wrap ${event.image ? '' : 'timeline-image-placeholder'}" aria-hidden="true">
-            ${event.image ? `
-              <img src="${resolveAssetPath(event.image)}" alt="${event.alt || event.title}" loading="lazy" decoding="async" style="${event.imagePosition ? `object-position: ${event.imagePosition};` : ''}" />
-            ` : `
-              <div class="timeline-placeholder-content">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="timeline-placeholder-icon" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="2"/>
-                  <circle cx="8.5" cy="8.5" r="1.5"/>
-                  <path d="M21 15l-5-5L5 21"/>
-                </svg>
-                <span>EVENT IMAGE TO BE PROVIDED</span>
+    timeline.innerHTML = `<div class="event-card-grid">${
+      siteData.events.map(event => {
+        const hasImage = Boolean(event.image);
+        const imageSrc = hasImage ? resolveAssetPath(event.image) : null;
+        return `
+          <article class="event-card">
+            <div class="event-card-image ${hasImage ? '' : 'event-card-image-placeholder'}">
+              ${hasImage
+                ? `<img src="${imageSrc}" alt="${event.alt || event.title}" loading="lazy" decoding="async" style="${event.imagePosition ? `object-position: ${event.imagePosition};` : ''}" />`
+                : `<div class="event-card-placeholder-inner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="2"/>
+                      <circle cx="8.5" cy="8.5" r="1.5"/>
+                      <path d="M21 15l-5-5L5 21"/>
+                    </svg>
+                    <span>IMAGE COMING SOON</span>
+                  </div>`
+              }
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta">
+                <span class="event-card-cat">${event.category || 'EVENT'}</span>
+                <span class="event-card-date">${event.date}</span>
               </div>
-            `}
-          </div>
-          <div class="timeline-card-content">
-            <div class="timeline-card-meta">
-              <span class="timeline-category-tag">${event.category || 'EVENT'}</span>
-              <span class="timeline-card-date-inline">${event.date}</span>
+              <h3 class="event-card-title">${event.title}</h3>
+              <p class="event-card-desc">${event.description}</p>
             </div>
-            <h3 class="timeline-event-title">${event.title}</h3>
-            ${locationInline}
-            <p class="timeline-event-desc">${event.description}</p>
-            ${outcomesHtml}
-            <div class="timeline-card-bottom">
-              <a class="timeline-cta-btn" href="${detailHref}">VIEW EVENT DETAILS <span class="cta-arrow" aria-hidden="true">→</span></a>
-            </div>
-          </div>
-        </div>
-      `;
-
-      const dateHtml = `
-        <div class="timeline-date-display">
-          <span class="timeline-date-primary">${event.date}</span>
-          ${event.location ? `<span class="timeline-location-tag">📍 ${event.location.split(',')[0]}</span>` : ''}
-        </div>
-      `;
-
-      return `
-        <article class="timeline-row ${sideClass}" data-index="${index}">
-          <div class="timeline-col-left ${isRight ? 'timeline-date-col' : 'timeline-card-col'}">
-            ${isRight ? dateHtml : cardHtml}
-          </div>
-          <div class="timeline-col-center">
-            <div class="timeline-node" aria-hidden="true">
-              <span class="timeline-node-dot"></span>
-            </div>
-          </div>
-          <div class="timeline-col-right ${isRight ? 'timeline-card-col' : 'timeline-date-col'}">
-            ${isRight ? cardHtml : dateHtml}
-          </div>
-        </article>
-      `;
-    }).join('');
-
-    if (noteEl) {
-      noteEl.innerHTML = `<p>Additional completed events will be added chronologically once confirmed in the official LHON activity document.</p>`;
-    }
+          </article>
+        `;
+      }).join('')
+    }</div>`;
   }
-
   function renderMemberCard(member, isFeatured = false) {
     const hasPhoto = Boolean(member.image);
     const photoHtml = hasPhoto
