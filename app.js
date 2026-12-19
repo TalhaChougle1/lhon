@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    LEO HANDS OF NURTURE — app.js v4
    ============================================================ */
 
@@ -348,14 +348,34 @@
     ],
     teamCategories: ['EXECUTIVE TEAM', 'SOCIAL MEDIA TEAM', 'HUMAN RESOURCE TEAM'],
     teamMembers: [],
-    /* Completed events strictly in chronological order from verified client records */
+    /* Completed events — newest first */
     events: [
+      {
+        id: 'english-bestie-learning',
+        title: 'English Learning Activities',
+        date: '17 October 2026',
+        category: 'EDUCATION',
+        description: 'Collaborated with English Bestie to teach English grammar to elementary and junior high school children in Pampang, distributing snacks and pencil cases.',
+        image: null,
+        location: 'Pampang, Panakkukang, Makassar',
+        detailPage: 'events/english-bestie-learning.html',
+      },
+      {
+        id: 'world-food-day-2026',
+        title: 'World Food Day Celebration',
+        date: '16 October 2026',
+        category: 'HUNGER',
+        description: 'Joined Lions Club Makassar Grow and the District Hunger Committee to commemorate World Food Day with a community service activity in Tunjung Mae Village.',
+        image: null,
+        location: 'Tunjung Mae Village, Makassar',
+        detailPage: 'events/world-food-day-2026.html',
+      },
       {
         id: 'clearer-vision-brighter-futures',
         title: 'Clearer Vision, Brighter Futures',
         date: '28 June 2026',
         category: 'VISION & SOCIAL SERVICE',
-        description: 'Free comprehensive eye examination and prescription glasses distribution for community members and youth at Gereja GPIB Bahtera Kasih Makassar.',
+        description: 'Free comprehensive eye examination and prescription glasses distribution for 877 community members and youth at Gereja GPIB Bahtera Kasih Makassar.',
         image: 'assets/images/web/IMG_4504.jpg',
         alt: 'Community outreach hall during Clearer Vision, Brighter Futures on 28 June 2026 in Makassar',
         imagePosition: 'center 45%',
@@ -375,22 +395,79 @@
           { src: 'assets/images/web/IMG_4492.jpg', caption: 'Eye Screening & Refraction Testing' },
         ],
       },
+      {
+        id: 'christmas-celebration-murni-2025',
+        title: 'Christmas Celebration — Murni Orphanage',
+        date: '22 December 2025',
+        category: 'COMMUNITY',
+        description: 'Organised a Christmas celebration for children of Murni Orphanage with 15 Leo members, distributing gifts of tumblers, pencils, notebooks and stationery.',
+        image: null,
+        location: 'Murni Orphanage, Makassar',
+        detailPage: 'events/christmas-celebration-murni-2025.html',
+      },
+      {
+        id: 'christmas-fundraising-cookies-2025',
+        title: 'Christmas Fundraising — Cookies for a Cause',
+        date: '10 December 2025',
+        category: 'FUNDRAISING',
+        description: 'Sold cookies in various flavours to raise funds for a Christmas celebration with the children of Murni Orphanage.',
+        image: null,
+        location: 'Jalan Dr. Sutomo, PSTM, Makassar',
+        detailPage: 'events/christmas-fundraising-cookies-2025.html',
+      },
+      {
+        id: 'gift-of-sight-phinisi-point',
+        title: 'Gift of Sight — Community Eye Screening',
+        date: '11 October 2025',
+        category: 'HEALTH',
+        description: 'Supported a large-scale vision service project at Mall Phinisi Point, assisting with participant registration and eyeglasses preparation for youth and adult beneficiaries.',
+        image: null,
+        location: 'Mall Phinisi Point, Makassar',
+        detailPage: 'events/gift-of-sight-phinisi-point.html',
+      },
+      {
+        id: 'feeding-stray-cats',
+        title: 'Feeding Stray Cats',
+        date: '28 September 2025',
+        category: 'COMMUNITY',
+        description: "Members fed stray cats along the streets surrounding Al-Markaz Mosque, reflecting the club's values of kindness, empathy and community care.",
+        image: null,
+        location: 'Al-Markaz Mosque area, Makassar',
+        detailPage: 'events/feeding-stray-cats.html',
+      },
+      {
+        id: 'sehari-bersama-anak-kanker',
+        title: 'Sehari Bersama Anak Kanker',
+        date: '27 September 2025',
+        category: 'CHILDHOOD CANCER',
+        description: 'Visited Yayasan Kasih Anak Kanker Indonesia (YKAKI), donating supplies and spending time with children through flower arranging, pot painting and seed planting.',
+        image: null,
+        location: 'Rumah YKAKI, Makassar',
+        detailPage: 'events/sehari-bersama-anak-kanker.html',
+      },
+      {
+        id: 'baf-run-makassar',
+        title: 'BAF RUN Makassar',
+        date: '3 August 2025',
+        category: 'HEALTH & COMMUNITY',
+        description: 'Joined a 3 km virtual run and Zumba session, then conducted social services for orphanage children and an environmental cleanup at Pantai Losari Beach.',
+        image: null,
+        location: 'Customer Xperience Center, Tanjung Bunga, Makassar',
+        detailPage: 'events/baf-run-makassar.html',
+      },
+      {
+        id: 'road-to-baf-run',
+        title: 'Road to BAF RUN',
+        date: '20 July 2025',
+        category: 'CHILDHOOD CANCER',
+        description: "Paraded along car-free Jalan Sudirman carrying a banner and encouraging the public to donate towards building a children's cancer house in Makassar.",
+        image: null,
+        location: 'Jalan Sudirman, Makassar',
+        detailPage: 'events/road-to-baf-run.html',
+      },
     ],
 
-    /* ── Homepage gallery ──────────────────────────────────────────
-       Single source of truth for OUR GALLERY on index.html.
-       Duplicates removed (visual + hash). Portrait images removed.
-       Removed:
-         IMG_4505 — near-identical wide hall shot as IMG_4504
-         IMG_4478 — same speaker subject/moment as IMG_4479 (lower res crop)
-         IMG_4481 — same speaker subject/moment as IMG_4479 (tightest crop)
-         IMG_4522 — same Gift of Sight handover pose as IMG_4521
-         IMG_4529 — same Gift of Sight handover pose as IMG_4521
-         IMG_4524 — same eye-exam desk scene as IMG_4493, less sharp
-         IMG_4530 — portrait orientation (788×1400), removed per spec
-         IMG_4531 — portrait orientation (788×1400), removed per spec
-    ────────────────────────────────────────────────────────────── */
-    galleryImages: [
+        galleryImages: [
       {
         src: 'assets/images/web/IMG_4504.jpg',
         ratio: 1.7766,
