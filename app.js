@@ -832,18 +832,10 @@
     timeline.innerHTML = siteData.events.map((event, index) => {
       const isRight = index % 2 === 1;
       const sideClass = isRight ? 'timeline-side-right' : 'timeline-side-left';
-      const outcomesHtml = Array.isArray(event.outcomes) && event.outcomes.length
-        ? `<ul class="timeline-outcomes" aria-label="Verified event outcomes">
-            ${event.outcomes.map(item => `<li>${item}</li>`).join('')}
-          </ul>`
-        : '';
-      const locationInline = event.location
-        ? `<p class="timeline-location-inline">📍 ${event.location}</p>`
-        : '';
       const detailHref = event.detailPage ? (isSubdir ? event.detailPage.replace(/^events\//, '') : event.detailPage) : `${basePath}${event.id}.html`;
 
       const cardHtml = `
-        <div class="timeline-event-card">
+        <a class="timeline-event-card" href="${detailHref}" aria-label="${event.title} — view event details">
           <div class="timeline-image-wrap ${event.image ? '' : 'timeline-image-placeholder'}" aria-hidden="true">
             ${event.image ? `
               <img src="${resolveAssetPath(event.image)}" alt="${event.alt || event.title}" loading="lazy" decoding="async" style="${event.imagePosition ? `object-position: ${event.imagePosition};` : ''}" />
@@ -854,24 +846,21 @@
                   <circle cx="8.5" cy="8.5" r="1.5"/>
                   <path d="M21 15l-5-5L5 21"/>
                 </svg>
-                <span>EVENT IMAGE TO BE PROVIDED</span>
+                <span>IMAGE COMING SOON</span>
               </div>
             `}
           </div>
           <div class="timeline-card-content">
             <div class="timeline-card-meta">
               <span class="timeline-category-tag">${event.category || 'EVENT'}</span>
-              <span class="timeline-card-date-inline">${event.date}</span>
             </div>
             <h3 class="timeline-event-title">${event.title}</h3>
-            ${locationInline}
             <p class="timeline-event-desc">${event.description}</p>
-            ${outcomesHtml}
             <div class="timeline-card-bottom">
-              <a class="timeline-cta-btn" href="${detailHref}">VIEW EVENT DETAILS <span class="cta-arrow" aria-hidden="true">→</span></a>
+              <span class="timeline-card-arrow" aria-hidden="true">→</span>
             </div>
           </div>
-        </div>
+        </a>
       `;
 
       const dateHtml = `
@@ -898,9 +887,7 @@
       `;
     }).join('');
 
-    if (noteEl) {
-      noteEl.innerHTML = `<p>Additional completed events will be added chronologically once confirmed in the official LHON activity document.</p>`;
-    }
+    if (noteEl) noteEl.innerHTML = '';
   }
 
   function renderMemberCard(member, isFeatured = false) {
